@@ -1,0 +1,6 @@
+{
+  "name": "Rahastore",
+  "description": "Animated marketplace shopping app with product search, cart, Stripe checkout, order updates, and admin panel",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
